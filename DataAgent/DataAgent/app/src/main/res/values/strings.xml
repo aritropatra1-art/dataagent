@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Data Agent</string>
+    <string name="acc_desc">Lets Data Agent tap the screen, press Back/Home, open apps and end calls when YOUR rules fire. Works fully offline. Only watches which app is in front.</string>
+</resources>
